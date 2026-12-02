@@ -6,10 +6,11 @@ use Tests\TestCase;
 
 class LegacyUrlRedirectTest extends TestCase
 {
-    /** Old WordPress ?p=XXXXX links should 301 to the homepage instead of duplicating it at 200. */
-    public function test_legacy_wordpress_query_redirects_to_home(): void
+    /** Spam-era ?p=XXXXX URLs must be 410 Gone, not merged into the homepage. */
+    public function test_legacy_spam_query_is_gone(): void
     {
-        $this->get('/?p=971143')->assertRedirect('/');
+        $this->get('/?p=971143')->assertStatus(410);
+        $this->get('/tip?p=5')->assertStatus(410);
     }
 
     /** The redirect middleware must not interfere with normal calculator routes. */
