@@ -40,7 +40,7 @@ return [
         'description' => 'Is there no tax on Social Security under the Big Beautiful Bill? Not quite. Estimate the $6,000 senior deduction that replaced it ($12,000 for couples) and your tax savings.',
         'keywords' => 'senior deduction calculator, no tax on social security, no tax on social security big beautiful bill, $6000 senior deduction calculator, senior bonus deduction calculator, enhanced senior deduction',
         'hero_description' => 'Estimate the new $6,000 deduction for taxpayers 65 and older, including the income phase-out.',
-        'related' => ['social-security-cola', 'federal-income-tax', 'retirement'],
+        'related' => ['social-security-cola', 'federal-income-tax', 'retirement', 'child-tax-credit'],
         'inputs' => [
             ['status', 'Filing status', 'joint', $statusHoh],
             ['seniors', 'People 65 or older on the return', 2, [1 => '1', 2 => '2 (joint returns only)']],
@@ -79,7 +79,7 @@ return [
         'description' => 'Free SALT cap calculator. See how much state, local and property tax you can deduct under the new $40,000 (2025) and $40,400 (2026) SALT cap and phase-out.',
         'keywords' => 'salt cap calculator, salt deduction calculator, salt cap 2026, new salt cap calculator, salt limit calculator, state and local tax deduction',
         'hero_description' => 'See how much state, local and property tax you can deduct under the new SALT cap.',
-        'related' => ['federal-income-tax', 'senior-deduction', 'take-home-pay'],
+        'related' => ['federal-income-tax', 'senior-deduction', 'take-home-pay', 'child-tax-credit'],
         'inputs' => [
             ['stateTax', 'State and local income (or sales) tax paid ($)', 18000],
             ['propertyTax', 'Property tax paid ($)', 12000],
@@ -133,7 +133,7 @@ return [
         'description' => 'Free take home pay calculator for 2026. Turn your salary into net pay per paycheck after federal income tax, Social Security, Medicare, state tax and 401(k).',
         'keywords' => 'take home pay calculator, paycheck calculator, salary after tax calculator, net pay calculator, biweekly pay calculator after taxes, paycheck calculator 2026',
         'hero_description' => 'Turn your salary into take-home pay per paycheck after taxes and 401(k).',
-        'related' => ['salary-to-hourly', 'federal-income-tax', 'bonus-tax'],
+        'related' => ['salary-to-hourly', 'federal-income-tax', 'bonus-tax', 'monthly-income', 'no-tax-on-overtime'],
         'inputs' => [
             ['salary', 'Annual salary ($)', 65000],
             ['periods', 'Pay frequency', 26, [52 => 'Weekly', 26 => 'Every two weeks', 24 => 'Twice a month', 12 => 'Monthly']],
@@ -156,7 +156,7 @@ return [
         'description' => 'Free 2026 federal income tax calculator. Find your tax, taxable income, effective tax rate and marginal tax bracket using the new 2026 IRS brackets.',
         'keywords' => 'federal income tax calculator, tax bracket calculator 2026, 2026 tax brackets, effective tax rate calculator, marginal tax rate calculator, income tax calculator',
         'hero_description' => 'Estimate your 2026 federal income tax, effective rate and tax bracket.',
-        'related' => ['take-home-pay', 'capital-gains-tax', 'salt-deduction'],
+        'related' => ['take-home-pay', 'capital-gains-tax', 'salt-deduction', 'child-tax-credit', 'no-tax-on-overtime'],
         'inputs' => [
             ['income', 'Gross income ($)', 75000],
             ['status', 'Filing status', 'single', $status],
@@ -301,7 +301,7 @@ return [
         'description' => 'Free salary to hourly calculator. Convert any annual salary into an hourly wage, plus daily, weekly, biweekly and monthly pay.',
         'keywords' => 'salary to hourly calculator, salary to hourly, salary to hourly converter, annual salary to hourly wage, how much is salary per hour',
         'hero_description' => 'Convert an annual salary into hourly, daily, weekly and monthly pay.',
-        'related' => ['hourly-to-salary', 'take-home-pay', 'payraise'],
+        'related' => ['hourly-to-salary', 'take-home-pay', 'payraise', 'monthly-income'],
         'inputs' => [
             ['salary', 'Annual salary ($)', 60000],
             ['hours', 'Hours per week', 40],
@@ -426,7 +426,7 @@ return [
         'description' => 'Free compound interest calculator with monthly contributions. See how your savings or investments grow with daily, monthly or yearly compounding.',
         'keywords' => 'compound interest calculator, compound interest calculator monthly, compound interest calculator with monthly contributions, investment growth calculator, savings calculator',
         'hero_description' => 'See how savings grow with compound interest and regular monthly contributions.',
-        'related' => ['savings-goal', 'rule-of-72', '401k'],
+        'related' => ['savings-goal', 'rule-of-72', '401k', 'cd'],
         'inputs' => [
             ['principal', 'Starting amount ($)', 10000],
             ['monthly', 'Monthly contribution ($)', 200],
@@ -444,7 +444,7 @@ return [
         'description' => 'Free savings goal calculator. Find out how much to save each month or week to reach a goal like an emergency fund, house down payment or vacation.',
         'keywords' => 'savings goal calculator, how much to save per month, savings calculator, emergency fund calculator, down payment savings calculator, monthly savings calculator',
         'hero_description' => 'Find out how much to save each month to reach your goal on time.',
-        'related' => ['compound-interest', 'rent-affordability', 'inflation'],
+        'related' => ['compound-interest', 'rent-affordability', 'inflation', 'cd'],
         'inputs' => [
             ['goal', 'Savings goal ($)', 20000],
             ['current', 'Already saved ($)', 2000],
@@ -461,7 +461,7 @@ return [
         'description' => 'Free CD calculator. See how much a certificate of deposit earns at any CD rate, your balance at maturity, and the interest you keep after taxes.',
         'keywords' => 'cd calculator, cd rate calculator, cd interest calculator, cd interest rate calculator, certificate of deposit calculator, cd rates calculator',
         'hero_description' => 'See what a CD earns by maturity and how much interest you keep after tax.',
-        'related' => ['savings-goal', 'compound-interest', 'inflation'],
+        'related' => ['savings-goal', 'compound-interest', 'inflation', 'interest-rate'],
         'inputs' => [
             ['deposit', 'Deposit ($)', 10000],
             ['apy', 'APY (%)', 4],
@@ -479,7 +479,7 @@ return [
         'description' => 'Free loan payment calculator. Find the monthly payment, total interest and total cost of a personal loan or any fixed-rate amortized loan.',
         'keywords' => 'loan payment calculator, personal loan calculator, monthly payment calculator, loan interest calculator, amortization calculator, loan calculator',
         'hero_description' => 'Find the monthly payment and total interest on a fixed-rate loan.',
-        'related' => ['car-payment', 'credit-card-payoff', 'debt-to-income'],
+        'related' => ['car-payment', 'credit-card-payoff', 'debt-to-income', 'interest-rate'],
         'inputs' => [
             ['amount', 'Loan amount ($)', 15000],
             ['rate', 'Interest rate (APR %)', 9],
@@ -511,7 +511,7 @@ return [
         'description' => 'Free car payment calculator. Estimate your monthly auto loan payment with sales tax, down payment and trade-in, plus total interest and first-year interest.',
         'keywords' => 'car payment calculator, auto loan calculator, car loan calculator, monthly car payment, car loan payment calculator, auto loan payment',
         'hero_description' => 'Estimate your monthly car payment including sales tax, down payment and trade-in.',
-        'related' => ['car-loan-interest-deduction', 'loan-payment', 'debt-to-income'],
+        'related' => ['car-loan-interest-deduction', 'loan-payment', 'debt-to-income', 'interest-rate'],
         'inputs' => [
             ['price', 'Vehicle price ($)', 35000],
             ['down', 'Down payment ($)', 5000],
@@ -562,7 +562,7 @@ return [
         'description' => 'Free rent affordability calculator. See how much rent you can afford using the 30% rule and the 40x landlord income rule, from your salary or hourly wage.',
         'keywords' => 'how much rent can i afford, rent affordability calculator, rent calculator, 30 percent rule rent, 40x rent rule, how much rent can i afford making $20 an hour',
         'hero_description' => 'See how much rent you can afford on your salary or hourly wage.',
-        'related' => ['debt-to-income', 'hourly-to-salary', 'savings-goal'],
+        'related' => ['debt-to-income', 'hourly-to-salary', 'savings-goal', 'cap-rate'],
         'inputs' => [
             ['income', 'Income ($)', 20],
             ['type', 'Income is', 'hourly', ['hourly' => 'Per hour (full-time)', 'annual' => 'Per year']],
@@ -650,7 +650,7 @@ return [
         'description' => 'Free profit margin calculator. Calculate gross margin, markup and profit from cost and price, or the price you need to hit a target margin.',
         'keywords' => 'margin calculator, profit margin calculator, gross margin calculator, margin calculator formula, margin vs markup, price for margin calculator',
         'hero_description' => 'Calculate gross margin, markup and the price you need for a target margin.',
-        'related' => ['markup', 'break-even', 'discount'],
+        'related' => ['markup', 'break-even', 'discount', 'tariff'],
         'inputs' => [
             ['cost', 'Cost ($)', 60],
             ['price', 'Selling price ($)', 100],
@@ -701,7 +701,7 @@ return [
         'description' => 'Free sales tax calculator. Add sales tax to a price or work backward from a total to find the price before tax and the tax amount.',
         'keywords' => 'sales tax calculator, reverse sales tax calculator, price before tax, how to calculate sales tax, sales tax rate calculator',
         'hero_description' => 'Add sales tax to a price, or work backward from a total that includes tax.',
-        'related' => ['discount', 'tip', 'margin'],
+        'related' => ['discount', 'tip', 'margin', 'tariff'],
         'inputs' => [
             ['amount', 'Amount ($)', 100],
             ['rate', 'Sales tax rate (%)', 7.25],
@@ -717,7 +717,7 @@ return [
         'description' => 'Free ROI calculator. Calculate return on investment and annualized ROI for any investment, project or marketing campaign.',
         'keywords' => 'roi calculator, return on investment calculator, annualized roi calculator, roi formula, how to calculate roi, marketing roi calculator',
         'hero_description' => 'Calculate total and annualized return on investment.',
-        'related' => ['cagr', 'compound-interest', 'break-even'],
+        'related' => ['cagr', 'compound-interest', 'break-even', 'cap-rate'],
         'inputs' => [
             ['cost', 'Amount invested ($)', 10000],
             ['value', 'Final value ($)', 15000],
@@ -764,7 +764,7 @@ return [
         'description' => 'Free age calculator. Find your exact age in years, months and days from your date of birth, plus total weeks and days lived and days to your next birthday.',
         'keywords' => 'age calculator, how old am i, date of birth calculator, exact age calculator, age in days calculator, birthday calculator',
         'hero_description' => 'Find your exact age in years, months and days, and days until your next birthday.',
-        'related' => ['date-difference', 'retirement', 'percentage'],
+        'related' => ['date-difference', 'retirement', 'percentage', 'tdee'],
         'inputs' => [
             ['birth', 'Date of birth', '1990-06-15', 'date'],
             ['asOf', 'Age as of', 'today', 'date'],
