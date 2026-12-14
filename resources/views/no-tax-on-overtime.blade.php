@@ -63,6 +63,7 @@
 
         <h3>Example</h3>
         <p>A single filer earns $25 an hour and works 5 overtime hours a week for 52 weeks, with a MAGI of $70,000. Qualified overtime is $25 &times; 0.5 &times; 5 &times; 52 = $3,250. That's under the cap and below the phase-out, so the full $3,250 is deductible. In the 22% bracket, that saves about $715 in federal income tax.</p>
+<p>A single filer earns $40 an hour and works 8 overtime hours a week for 50 weeks, with a MAGI of $170,000. Qualified overtime is $40 &times; 0.5 &times; 8 &times; 50 = $8,000, which is under the $12,500 cap. But MAGI is $20,000 over the $150,000 threshold, so the deduction drops by $2,000 to $6,000. In the 24% bracket, that saves about $1,440.</p>
 
         <div class="calculator-faq mt-4">
             <h3>Frequently Asked Questions</h3>
@@ -95,6 +96,13 @@
                 <li>Keep your pay stubs. They're the easiest record of overtime hours and rates.</li>
                 <li>Use our <a href="/overtime">overtime pay calculator</a> to see your total overtime earnings first.</li>
                 <li>Earn tips too? Try the <a href="/no-tax-on-tips">no tax on tips calculator</a>. You can claim both deductions.</li>
+            </ul>
+        </div>
+
+        <div class="sources mt-4">
+            <h3>Sources</h3>
+            <ul>
+                <li><a href="https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions" rel="noopener">IRS: One, Big, Beautiful Bill provisions</a></li>
             </ul>
         </div>
     </article>

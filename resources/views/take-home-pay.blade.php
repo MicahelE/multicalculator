@@ -22,6 +22,7 @@
 
 <h3>Example</h3>
 <p>A single filer earns $65,000, is paid every two weeks, puts 5% in a 401(k) and pays a 4% state tax. The 401(k) takes $3,250. Federal income tax on $45,650 of taxable income is $5,230. Social Security and Medicare are $4,972.50, and state tax is $2,470. Take-home pay is $49,077.50 a year, or $1,887.60 per paycheck.</p>
+<p>A married couple filing jointly earns $110,000 in Texas, is paid monthly and puts 6% in a 401(k). The 401(k) takes $6,600, leaving $71,200 of taxable income after the $32,200 standard deduction. Federal income tax is $8,048, Social Security and Medicare are $8,415, and Texas has no state income tax. Take-home pay is $86,937 a year, or $7,244.75 a month.</p>
 
 <div class="calculator-faq mt-4">
     <h3>Frequently Asked Questions</h3>
@@ -41,6 +42,14 @@
     <ul>
         <li>Getting a bonus? It's withheld differently. Try the <a href="/bonus-tax">bonus tax calculator</a>.</li>
         <li>Paid hourly? Convert first with the <a href="/hourly-to-salary">hourly to salary calculator</a>.</li>
+    </ul>
+</div>
+
+<div class="sources mt-4">
+    <h3>Sources</h3>
+    <ul>
+        <li><a href="https://www.irs.gov/filing/federal-income-tax-rates-and-brackets" rel="noopener">IRS: Federal income tax rates and brackets</a></li>
+        <li><a href="https://www.irs.gov/taxtopics/tc751" rel="noopener">IRS Topic 751: Social Security and Medicare withholding rates</a></li>
     </ul>
 </div>
 @endsection

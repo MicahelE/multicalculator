@@ -25,6 +25,10 @@ eq(f['salt-deduction']({ stateTax: 30000, propertyTax: 20000, year: 2026, status
 eq(f['salt-deduction']({ stateTax: 30000, propertyTax: 20000, year: 2026, status: 'joint', magi: 900000 }).deduction, 10000);
 eq(f['child-tax-credit']({ children: 2, others: 0, status: 'joint', magi: 120000, earned: 120000 }).credit, 4400);
 eq(f['child-tax-credit']({ children: 2, others: 0, status: 'single', magi: 200001, earned: 200001 }).credit, 4350);
+eq(f['child-tax-credit']({ children: 2, others: 0, status: 'single', magi: 210000, earned: 210000 }).credit, 3900);
+eq(f['child-tax-credit']({ children: 1, others: 0, status: 'single', magi: 15000, earned: 15000 }).refundable, 1700);
+eq(f['take-home-pay']({ salary: 110000, status: 'joint', periods: 12, k401: 6, stateRate: 0 }).paycheck, 7244.75);
+eq(f['take-home-pay']({ salary: 110000, status: 'joint', periods: 12, k401: 6, stateRate: 0 }).federal, 8048);
 eq(f['social-security-cola']({ benefit: 2095, cola: 3.6 }).monthly, 75.42);
 const ca = f['california-income-tax']({ salary: 85000, status: 'single', k401: 5 });
 eq(ca.caTax, 3125.12);

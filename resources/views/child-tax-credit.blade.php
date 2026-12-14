@@ -24,6 +24,7 @@
 <h3>Examples</h3>
 <p>A married couple with two kids and $120,000 of income gets the full $4,400. Of that, up to $3,400 is refundable.</p>
 <p>A single parent of two with MAGI of $210,000 is $10,000 over the threshold, so the credit drops by $500 to $3,900.</p>
+<p>A single parent of one child earns $15,000. The credit is $2,200, but they owe little or no income tax, so most of it can't be used to cut a tax bill. What they get back is the refundable part: 15% of $12,500 (earnings above $2,500) is $1,875, capped at $1,700 per child, so they receive up to $1,700 as a refund.</p>
 
 <div class="calculator-faq mt-4">
     <h3>Frequently Asked Questions</h3>
@@ -43,6 +44,14 @@
     <ul>
         <li>See your overall bill with the <a href="/federal-income-tax">federal income tax calculator</a>, then subtract your credit.</li>
         <li>Adjust your W-4 for the credit to get the money in your paychecks instead of waiting for a refund.</li>
+    </ul>
+</div>
+
+<div class="sources mt-4">
+    <h3>Sources</h3>
+    <ul>
+        <li><a href="https://www.irs.gov/credits-deductions/individuals/child-tax-credit" rel="noopener">IRS: Child Tax Credit</a></li>
+        <li><a href="https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions" rel="noopener">IRS: One, Big, Beautiful Bill provisions</a></li>
     </ul>
 </div>
 @endsection
