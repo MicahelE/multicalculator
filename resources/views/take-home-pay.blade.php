@@ -48,8 +48,9 @@
 <div class="sources mt-4">
     <h3>Sources</h3>
     <ul>
-        <li><a href="https://www.irs.gov/filing/federal-income-tax-rates-and-brackets" rel="noopener">IRS: Federal income tax rates and brackets</a></li>
+        <li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" rel="noopener">IRS: 2026 tax brackets and standard deduction</a></li>
         <li><a href="https://www.irs.gov/taxtopics/tc751" rel="noopener">IRS Topic 751: Social Security and Medicare withholding rates</a></li>
+        <li><a href="https://www.ssa.gov/oact/cola/cbb.html" rel="noopener">SSA: Social Security wage base ($184,500 for 2026)</a></li>
     </ul>
 </div>
 @endsection

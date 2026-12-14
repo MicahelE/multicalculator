@@ -102,7 +102,8 @@
         <div class="sources mt-4">
             <h3>Sources</h3>
             <ul>
-                <li><a href="https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions" rel="noopener">IRS: One, Big, Beautiful Bill provisions</a></li>
+                <li><a href="https://www.irs.gov/newsroom/what-to-know-about-the-no-tax-on-overtime-deduction" rel="noopener">IRS: What to know about the No Tax on Overtime deduction</a></li>
+                <li><a href="https://www.dol.gov/agencies/whd/overtime" rel="noopener">U.S. Department of Labor: Overtime pay under the FLSA</a></li>
             </ul>
         </div>
     </article>

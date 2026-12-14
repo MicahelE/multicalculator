@@ -50,8 +50,7 @@
 <div class="sources mt-4">
     <h3>Sources</h3>
     <ul>
-        <li><a href="https://www.irs.gov/credits-deductions/individuals/child-tax-credit" rel="noopener">IRS: Child Tax Credit</a></li>
-        <li><a href="https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions" rel="noopener">IRS: One, Big, Beautiful Bill provisions</a></li>
+        <li><a href="https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents" rel="noopener">IRS: Child Tax Credit and Credit for Other Dependents</a></li>
     </ul>
 </div>
 @endsection
